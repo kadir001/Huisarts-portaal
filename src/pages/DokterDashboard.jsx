@@ -1,6 +1,6 @@
-import './huisartsdashboard.css';
+import './DokterDashboard.css';
 
-function HuisartsDashboard() {
+function DokterDashboard() {
     const patients = [
         { id: 1, name: 'Sam Jansen', dateOfBirth: '12-05-1985' },
         { id: 2, name: 'Alex de Vries', dateOfBirth: '03-11-1992' },
@@ -15,7 +15,7 @@ function HuisartsDashboard() {
 
     return (
         <main className="dashboard">
-            <h1>Huisartsdashboard</h1>
+            <h1>DokterDashboard</h1>
 
             <section className="dashboard-section" aria-labelledby="patients-heading">
                 <h2 id="patients-heading">Patiënten</h2>
@@ -47,4 +47,4 @@ function HuisartsDashboard() {
     );
 }
 
-export default HuisartsDashboard;
+export default DokterDashboard;

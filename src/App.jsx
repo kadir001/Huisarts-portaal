@@ -1,6 +1,6 @@
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
-import Login from './Login';
-import HuisartsDashboard from './HuisartsDashboard';
+import Login from './pages/Login.jsx';
+import DokterDashboard from './pages/DokterDashboard.jsx';
 
 function App() {
     return (
@@ -8,12 +8,12 @@ function App() {
             <nav>
                 <Link to="/">Inloggen</Link>
                 {' | '}
-                <Link to="/dashboard">Huisartsdashboard bekijken</Link>
+                <Link to="/dashboard">DokterDashboard bekijken</Link>
             </nav>
 
             <Routes>
                 <Route path="/" element={<Login />} />
-                <Route path="/dashboard" element={<HuisartsDashboard />} />
+                <Route path="/dashboard" element={<DokterDashboard />} />
             </Routes>
         </BrowserRouter>
     );
