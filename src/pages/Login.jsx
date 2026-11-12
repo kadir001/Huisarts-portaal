@@ -1,4 +1,4 @@
-import Button from './Button';
+import Button from '../components/Button.jsx';
 import './Login.css';
 
 function Login() {
@@ -11,7 +11,7 @@ function Login() {
         <main className="login-page">
             <section className="login-card">
                 <h1>Inloggen</h1>
-                <p>Log in op het patiëntenportaal.</p>
+                <p>Log in op het huisartsportaal.</p>
 
                 <form className="login-form" onSubmit={handleSubmit}>
                     <label htmlFor="email">E-mailadres</label>
