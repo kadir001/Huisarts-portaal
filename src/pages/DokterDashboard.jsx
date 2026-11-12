@@ -1,3 +1,5 @@
+import './huisartsdashboard.css';
+
 function HuisartsDashboard() {
     const patients = [
         { id: 1, name: 'Sam Jansen', dateOfBirth: '12-05-1985' },

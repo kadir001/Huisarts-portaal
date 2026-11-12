@@ -1,0 +1,80 @@
+.dashboard {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+    color: #203b35;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard h1 {
+    margin-bottom: 2rem;
+    color: #173d36;
+}
+
+.dashboard-section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+}
+
+.dashboard-section h2 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #176b5b;
+}
+
+.patient-list,
+.appointment-list {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.patient-card,
+.appointment-card {
+    padding: 1rem;
+    border: 1px solid #d8e4e0;
+    border-radius: 0.5rem;
+    background-color: #f8fbfa;
+}
+
+.patient-card h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+}
+
+.patient-card p {
+    margin: 0;
+    color: #53665f;
+}
+
+.appointment-card {
+    display: grid;
+    grid-template-columns: 5rem 1fr 1fr;
+    gap: 1rem;
+    align-items: center;
+}
+
+.appointment-card time {
+    font-weight: 700;
+    color: #176b5b;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 1rem;
+    }
+
+    .dashboard-section {
+        padding: 1rem;
+    }
+
+    .appointment-card {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+}
