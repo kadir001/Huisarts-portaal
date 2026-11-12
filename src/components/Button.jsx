@@ -1,6 +1,12 @@
+import './Button.css';
+
 function Button({ children, type = 'button', onClick }) {
     return (
-        <button type={type} onClick={onClick}>
+        <button
+            className="button"
+            type={type}
+            onClick={onClick}
+        >
             {children}
         </button>
     );

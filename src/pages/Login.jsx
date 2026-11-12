@@ -1,4 +1,5 @@
-import Button from '../components/Button';
+import Button from './Button';
+import './Login.css';
 
 function Login() {
     const handleSubmit = (event) => {
@@ -7,30 +8,37 @@ function Login() {
     };
 
     return (
-        <main>
-            <h1>Inloggen</h1>
+        <main className="login-page">
+            <section className="login-card">
+                <h1>Inloggen</h1>
+                <p>Log in op het patiëntenportaal.</p>
 
-            <form onSubmit={handleSubmit}>
-                <label htmlFor="email">E-mailadres</label>
-                <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    autoComplete="email"
-                    required
-                />
+                <form className="login-form" onSubmit={handleSubmit}>
+                    <label htmlFor="email">E-mailadres</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autoComplete="email"
+                        required
+                    />
 
-                <label htmlFor="password">Wachtwoord</label>
-                <input
-                    id="password"
-                    name="password"
-                    type="password"
-                    autoComplete="current-password"
-                    required
-                />
+                    <label htmlFor="password">Wachtwoord</label>
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        autoComplete="current-password"
+                        required
+                    />
 
-                <Button type="submit">Inloggen</Button>
-            </form>
+                    <Button type="submit">Inloggen</Button>
+                </form>
+
+                <p className="register-link">
+                    Nog geen account? <a href="/register">Account aanmaken</a>
+                </p>
+            </section>
         </main>
     );
 }
