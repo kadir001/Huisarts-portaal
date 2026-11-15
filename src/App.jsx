@@ -1,14 +1,15 @@
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
 import Logo from './components/Logo.jsx';
+import LogoutButton from './components/LogoutButton.jsx';
 import Login from './pages/Login.jsx';
 import DokterDashboard from './pages/DokterDashboard.jsx';
 import Register from './pages/Register.jsx';
 import PatientDashboard from './pages/PatientDashboard.jsx';
 import './App.css';
 
-function App() {
+function AppLayout() {
   return (
-    <BrowserRouter>
+    <>
       <header className="site-header">
         <Link className="site-header__brand" to="/" aria-label="Huisartsportaal, naar inloggen">
           <Logo />
@@ -20,6 +21,8 @@ function App() {
           <Link to="/register">Registreren</Link>
           <Link to="/patient-dashboard">Patiëntdashboard</Link>
         </nav>
+
+        <LogoutButton />
       </header>
 
       <main className="app-main">
@@ -30,6 +33,14 @@ function App() {
           <Route path="/patient-dashboard" element={<PatientDashboard />} />
         </Routes>
       </main>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppLayout />
     </BrowserRouter>
   );
 }
