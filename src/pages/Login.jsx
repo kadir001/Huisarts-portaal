@@ -1,13 +1,15 @@
 import Button from '../components/Button.jsx';
 import './Login.css';
 
+
 function Login() {
     const handleSubmit = (event) => {
         event.preventDefault();
         // De login logica
     };
 
-    return (
+    return (<>
+
         <main className="login-page">
             <section className="login-card">
                 <h1>Inloggen</h1>
@@ -39,7 +41,7 @@ function Login() {
                     Nog geen account? <a href="/register">Account aanmaken</a>
                 </p>
             </section>
-        </main>
+        </main></>
     );
 }
 
