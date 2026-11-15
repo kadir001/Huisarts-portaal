@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Button from '../components/Button.jsx';
 import './Login.css';
 
@@ -38,7 +39,7 @@ function Login() {
                 </form>
 
                 <p className="register-link">
-                    Nog geen account? <a href="/register">Account aanmaken</a>
+                    Nog geen account? <Link to="/register">Account aanmaken</Link>
                 </p>
             </section>
         </main></>
