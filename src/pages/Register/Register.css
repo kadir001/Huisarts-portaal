@@ -1,0 +1,17 @@
+.auth-form--register {
+    gap: 14px;
+}
+
+.auth-form--register .button {
+    margin-top: 4px;
+}
+
+.auth-message + .auth-message {
+    margin-top: 8px;
+}
+
+@media (max-width: 520px) {
+    .auth-form--register {
+        gap: 13px;
+    }
+}
