@@ -1,16 +1,7 @@
-# React + Vite
+## Huisartsportaal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Het Huisartsportaal is een webapplicatie in ontwikkeling voor patiënten en huisartsen. Het doel is om patiëntgegevens en belangrijke praktijkinformatie op een overzichtelijke plek samen te brengen.
 
-Currently, two official plugins are available:
+De eerste versie bevat een inlog- en registratiescherm, een patiëntdashboard en een huisartsdashboard. De verdere uitwerking is gebaseerd op zes entiteiten: patiënt, huisarts, medisch dossier, afspraak, consultatie en voorschrift. Deze vormen samen de basis voor functies zoals patiëntgegevens bekijken, afspraken beheren en medische informatie vastleggen.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Het project wordt stap voor stap uitgebreid. De patiëntgegevens die nu in de applicatie staan, zijn fictief en dienen als demonstratiemateriaal.
